@@ -133,7 +133,9 @@ def get_plans():
     response.raise_for_status()
     soup = BeautifulSoup(response.text, "html.parser")
     plans = {}
-print(soup)
+    print(soup)
+    print(soup.select('a[href^="/plans/"]'))
+    return plans
     for a in soup.select('a[href^="/plans/"]'):
         href = a.get("href")
         if not href:
