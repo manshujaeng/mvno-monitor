@@ -150,8 +150,8 @@ def get_plans():
 
         text = a.get_text(" ", strip=True)
 
-        #print(len(text))
-        #print(text)
+        print(len(text))
+        print(text)
 
         if len(text) < 20:  # 설명이 짧은건 상품설명이 아니라고 보고 버림?
             continue
@@ -193,8 +193,8 @@ def main():
                 f"{format_plan(text)}\n\n"
                 f"https://www.moyoplan.com{plan_id}"
             )
-            #print(message)
-            send_telegram(format_plan(message))
+            print(message)
+            #send_telegram(format_plan(message))
             cnt+=1            
 
     # 변경
@@ -207,8 +207,8 @@ def main():
                 f"{format_plan(text)}\n\n"
                 f"https://www.moyoplan.com{plan_id}"
             )
-            #print(message)
-            send_telegram(format_plan(message))
+            print(message)
+            #send_telegram(format_plan(message))
             cnt+=1
 
     save_current(current)
