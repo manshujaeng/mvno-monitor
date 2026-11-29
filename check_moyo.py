@@ -133,25 +133,18 @@ def get_plans():
     response.raise_for_status()
     soup = BeautifulSoup(response.text, "html.parser")
     #plans = {}
-    
+    #=======================================================
+
     plans = soup.select('a[href^="/plans/"]')
-    plan_links = []
+    print("전체 링크 개수:", len(plans))
+
     for a in plans:
         href = a.get("href", "")
-        # /plans/숫자 형태의 링크만 통과
-        if re.fullmatch(r"/plans/\d+", href):
-            plan_links.append(a)
-        
-        print("요금제 상세 링크 개수:", len(plan_links))
-
-    for a in plan_links[:10]:
-        print("링크:", a.get("href"))
-        print("내용:", a.get_text(" ", strip=True))
-        print("-----------------------")
+        print("href:", repr(href))
     
     return plans
 
-    
+    #=======================================================    
     for a in soup.select('a[href^="/plans/"]'):
         href = a.get("href")
         if not href:
