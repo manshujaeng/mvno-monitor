@@ -133,7 +133,7 @@ def get_plans():
     response.raise_for_status()
     soup = BeautifulSoup(response.text, "html.parser")
     plans = {}
-
+print(soup)
     for a in soup.select('a[href^="/plans/"]'):
         href = a.get("href")
         if not href:
@@ -150,8 +150,8 @@ def get_plans():
 
         text = a.get_text(" ", strip=True)
 
-        print(len(text))
-        print(text)
+        #print(len(text))
+        #print(text)
 
         if len(text) < 20:  # 설명이 짧은건 상품설명이 아니라고 보고 버림?
             continue
