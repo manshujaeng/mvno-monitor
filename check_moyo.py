@@ -134,8 +134,8 @@ def get_plans():
     response.raise_for_status()
     soup = BeautifulSoup(response.text, "html.parser")
     plans = {}
-    total_links = 0    # 20261130 수정
-    matched_links = 0  # 20261130 수정
+    total_links = 0 
+    matched_links = 0 
 
     for a in soup.select('a[href^="/plans/"]'):
         total_links += 1
@@ -151,21 +151,12 @@ def get_plans():
 
         matched_links += 1
         plan_id = match.group(1)
-
         text = a.get_text(" ", strip=True)
-
-        if len(text) < 20:
-            continue
-
-        plans[plan_id] = clean_plan_text(text)
-
-        #print(len(text))
-        #print(text)
 
         if len(text) < 20:  # 설명이 짧은건 상품설명이 아니라고 보고 버림?
             continue
 
-        plans[href] = clean_plan_text(text)  # 앞에 별점과 뒤에 000명이 선택 제거
+        plans[plan_id] = clean_plan_text(text)  # 앞에 별점과 뒤에 000명이 선택 제거
 
     print("전체 /plans/ 링크:", total_links)
     print("요금제 상세 링크:", matched_links)
