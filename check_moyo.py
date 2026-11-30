@@ -149,7 +149,7 @@ def get_plans():
         if not match:
             continue
 
-        matched_links += 1
+        #matched_links += 1
         plan_id = match.group(1)
         text = a.get_text(" ", strip=True)
 
