@@ -134,8 +134,8 @@ def get_plans():
     response.raise_for_status()
     soup = BeautifulSoup(response.text, "html.parser")
     plans = {}
-    total_links = 0 
-    matched_links = 0 
+    #total_links = 0 
+    #matched_links = 0 
 
     for a in soup.select('a[href^="/plans/"]'):
         total_links += 1
@@ -158,9 +158,9 @@ def get_plans():
 
         plans[plan_id] = clean_plan_text(text)  # 앞에 별점과 뒤에 000명이 선택 제거
 
-    print("전체 /plans/ 링크:", total_links)
-    print("요금제 상세 링크:", matched_links)
-    print("최종 추출 요금제:", len(plans))
+    #print("전체 /plans/ 링크:", total_links)
+    #print("요금제 상세 링크:", matched_links)
+    #print("최종 추출 요금제:", len(plans))
     
     return plans
 
@@ -187,7 +187,7 @@ def save_current(data):
 def main():
     cnt = 0  #발송카운트
     current = get_plans()
-    print("current 자료형:", type(current))
+    ##print("current 자료형:", type(current))
     if not current:
         print("MOYO 요금제 추출 실패 또는 결과 0건 - 기존 데이터 유지")
         send_telegram("[모요] 요금제 정보 수집 결과가 0건입니다. 확인이 필요합니다.")
@@ -199,12 +199,12 @@ def main():
     # 신규
     for plan_id, text in current.items():
         if plan_id not in previous:
-            message = ("[모요]\n\n🆕 신규 요금제\n\n"
-                f"{format_plan(text)}\n\n"
-                f"https://www.moyoplan.com{plan_id}"
+            message = ("[모요] 🆕 신규 요금제\n"
+                f"{format_plan(text)}\n"
+                f"https://www.moyoplan.com/plans/{plan_id}"
             )
-            print(message)
-            #send_telegram(format_plan(message))
+            #print(message)
+            send_telegram(format_plan(message))
             cnt+=1            
 
     # 변경
@@ -213,12 +213,12 @@ def main():
             continue
 
         if text != previous[plan_id]:
-            message = ("[모요]\n\n🔄 요금제 정보 변경\n\n"
-                f"{format_plan(text)}\n\n"
-                f"https://www.moyoplan.com{plan_id}"
+            message = ("[모요] 🔄 요금제 정보 변경\n"
+                f"{format_plan(text)}\n"
+                f"https://www.moyoplan.com/plans/{plan_id}"
             )
-            print(message)
-            #send_telegram(format_plan(message))
+            #print(message)
+            send_telegram(format_plan(message))
             cnt+=1
 
     save_current(current)
