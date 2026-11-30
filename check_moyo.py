@@ -134,11 +134,11 @@ def get_plans():
     response.raise_for_status()
     soup = BeautifulSoup(response.text, "html.parser")
     plans = {}
-    #total_links = 0 
-    #matched_links = 0 
+    total_links = 0 
+    matched_links = 0 
 
     for a in soup.select('a[href^="/plans/"]'):
-        #total_links += 1
+        total_links += 1
 
         href = a.get("href", "").strip()
         path = urlparse(href).path
@@ -149,7 +149,7 @@ def get_plans():
         if not match:
             continue
 
-        #matched_links += 1
+        matched_links += 1
         plan_id = match.group(1)
         text = a.get_text(" ", strip=True)
 
@@ -158,9 +158,9 @@ def get_plans():
 
         plans[plan_id] = clean_plan_text(text)  # 앞에 별점과 뒤에 000명이 선택 제거
 
-    #print("전체 /plans/ 링크:", total_links)
-    #print("요금제 상세 링크:", matched_links)
-    #print("최종 추출 요금제:", len(plans))
+    print("전체 /plans/ 링크:", total_links)
+    print("요금제 상세 링크:", matched_links)
+    print("최종 추출 요금제:", len(plans))
     
     return plans
 
