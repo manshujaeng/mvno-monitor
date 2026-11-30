@@ -3,6 +3,7 @@ import os
 import requests
 from bs4 import BeautifulSoup
 import re
+from urllib.parse import urlparse
 import time
 
 url = (
@@ -132,34 +133,31 @@ def get_plans():
 
     response.raise_for_status()
     soup = BeautifulSoup(response.text, "html.parser")
-    #plans = {}
-    #=======================================================
+    plans = {}
+    total_links = 0    # 20261130 수정
+    matched_links = 0  # 20261130 수정
 
-    plans = soup.select('a[href^="/plans/"]')
-    print("전체 링크 개수:", len(plans))
-
-    for a in plans:
-        href = a.get("href", "")
-        print("href:", repr(href))
-    
-    return plans
-
-    #=======================================================    
     for a in soup.select('a[href^="/plans/"]'):
-        href = a.get("href")
-        if not href:
+        total_links += 1
+
+        href = a.get("href", "").strip()
+        path = urlparse(href).path
+
+        # /plans/숫자 형태의 링크만 추출
+        match = re.fullmatch(r"/plans/(\d+)/?", path)
+
+        if not match:
             continue
 
-        # /plans/12345 만 허용
-        parts = href.split("/")
-
-        if len(parts) != 3:
-            continue
-
-        if not parts[2].isdigit():
-            continue
+        matched_links += 1
+        plan_id = match.group(1)
 
         text = a.get_text(" ", strip=True)
+
+        if len(text) < 20:
+            continue
+
+        plans[plan_id] = clean_plan_text(text)
 
         #print(len(text))
         #print(text)
@@ -169,6 +167,10 @@ def get_plans():
 
         plans[href] = clean_plan_text(text)  # 앞에 별점과 뒤에 000명이 선택 제거
 
+    print("전체 /plans/ 링크:", total_links)
+    print("요금제 상세 링크:", matched_links)
+    print("최종 추출 요금제:", len(plans))
+    
     return plans
 
 
@@ -194,6 +196,12 @@ def save_current(data):
 def main():
     cnt = 0  #발송카운트
     current = get_plans()
+    print("current 자료형:", type(current))
+    if not current:
+        print("MOYO 요금제 추출 실패 또는 결과 0건 - 기존 데이터 유지")
+        send_telegram("[모요] 요금제 정보 수집 결과가 0건입니다. 확인이 필요합니다.")
+        return
+    
     previous = load_previous()
     print(f"현재 요금제 수: {len(current)}")
 
