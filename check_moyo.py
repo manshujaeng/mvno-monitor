@@ -138,7 +138,7 @@ def get_plans():
     #matched_links = 0 
 
     for a in soup.select('a[href^="/plans/"]'):
-        total_links += 1
+        #total_links += 1
 
         href = a.get("href", "").strip()
         path = urlparse(href).path
