@@ -1,6 +1,6 @@
 {
-  "9077": {
-    "productId": 9077,
+  "9178": {
+    "productId": 9178,
     "partnerName": "찬스모바일",
     "productName": "24개월 안심 요금제",
     "networkOperator": "LGU",
@@ -11,8 +11,8 @@
     "contractDiscountPeriod": 24,
     "contractDiscountAmount": 26800
   },
-  "9069": {
-    "productId": 9069,
+  "9174": {
+    "productId": 9174,
     "partnerName": "찬스모바일",
     "productName": "24개월 안심 요금제",
     "networkOperator": "LGU",
@@ -23,8 +23,8 @@
     "contractDiscountPeriod": 24,
     "contractDiscountAmount": 26800
   },
-  "9061": {
-    "productId": 9061,
+  "9162": {
+    "productId": 9162,
     "partnerName": "찬스모바일",
     "productName": "24개월 안심 요금제",
     "networkOperator": "LGU",
@@ -35,8 +35,8 @@
     "contractDiscountPeriod": 24,
     "contractDiscountAmount": 26800
   },
-  "9033": {
-    "productId": 9033,
+  "9156": {
+    "productId": 9156,
     "partnerName": "찬스모바일",
     "productName": "24개월 안심 요금제",
     "networkOperator": "LGU",
@@ -47,8 +47,8 @@
     "contractDiscountPeriod": 24,
     "contractDiscountAmount": 26800
   },
-  "9024": {
-    "productId": 9024,
+  "9147": {
+    "productId": 9147,
     "partnerName": "찬스모바일",
     "productName": "24개월 안심 요금제",
     "networkOperator": "LGU",
@@ -59,20 +59,8 @@
     "contractDiscountPeriod": 24,
     "contractDiscountAmount": 26800
   },
-  "8988": {
-    "productId": 8988,
-    "partnerName": "찬스모바일",
-    "productName": "속도빠른 5G 요금제 최대할인~",
-    "networkOperator": "LGU",
-    "networkProtocol": "5G",
-    "monthlyPaymentFee": 28200,
-    "data": 125,
-    "dataAfter": "5Mbps",
-    "contractDiscountPeriod": 24,
-    "contractDiscountAmount": 26800
-  },
-  "8986": {
-    "productId": 8986,
+  "9137": {
+    "productId": 9137,
     "partnerName": "찬스모바일",
     "productName": "24개월 안심 요금제",
     "networkOperator": "LGU",
@@ -83,20 +71,8 @@
     "contractDiscountPeriod": 24,
     "contractDiscountAmount": 26800
   },
-  "8980": {
-    "productId": 8980,
-    "partnerName": "찬스모바일",
-    "productName": "속도빠른 5G 요금제 최대할인~",
-    "networkOperator": "LGU",
-    "networkProtocol": "5G",
-    "monthlyPaymentFee": 28200,
-    "data": 125,
-    "dataAfter": "5Mbps",
-    "contractDiscountPeriod": 24,
-    "contractDiscountAmount": 26800
-  },
-  "8978": {
-    "productId": 8978,
+  "9119": {
+    "productId": 9119,
     "partnerName": "찬스모바일",
     "productName": "24개월 안심 요금제",
     "networkOperator": "LGU",
@@ -107,116 +83,8 @@
     "contractDiscountPeriod": 24,
     "contractDiscountAmount": 26800
   },
-  "8955": {
-    "productId": 8955,
-    "partnerName": "찬스모바일",
-    "productName": "24개월 안심 요금제",
-    "networkOperator": "LGU",
-    "networkProtocol": "5G",
-    "monthlyPaymentFee": 25840,
-    "data": 95,
-    "dataAfter": "3Mbps",
-    "contractDiscountPeriod": 24,
-    "contractDiscountAmount": 23660
-  },
-  "8952": {
-    "productId": 8952,
-    "partnerName": "찬스모바일",
-    "productName": "속도빠른 5G 요금제 최대할인~",
-    "networkOperator": "LGU",
-    "networkProtocol": "5G",
-    "monthlyPaymentFee": 28200,
-    "data": 125,
-    "dataAfter": "5Mbps",
-    "contractDiscountPeriod": 24,
-    "contractDiscountAmount": 26800
-  },
-  "8945": {
-    "productId": 8945,
-    "partnerName": "찬스모바일",
-    "productName": "속도빠른 5G 요금제 최대할인~",
-    "networkOperator": "LGU",
-    "networkProtocol": "5G",
-    "monthlyPaymentFee": 28200,
-    "data": 125,
-    "dataAfter": "5Mbps",
-    "contractDiscountPeriod": 24,
-    "contractDiscountAmount": 26800
-  },
-  "8941": {
-    "productId": 8941,
-    "partnerName": "찬스모바일",
-    "productName": "24개월 안심 요금제",
-    "networkOperator": "LGU",
-    "networkProtocol": "5G",
-    "monthlyPaymentFee": 25840,
-    "data": 95,
-    "dataAfter": "3Mbps",
-    "contractDiscountPeriod": 24,
-    "contractDiscountAmount": 23660
-  },
-  "8913": {
-    "productId": 8913,
-    "partnerName": "찬스모바일",
-    "productName": "24개월 안심 요금제",
-    "networkOperator": "LGU",
-    "networkProtocol": "5G",
-    "monthlyPaymentFee": 28200,
-    "data": 125,
-    "dataAfter": "5Mbps",
-    "contractDiscountPeriod": 24,
-    "contractDiscountAmount": 26800
-  },
-  "8905": {
-    "productId": 8905,
-    "partnerName": "찬스모바일",
-    "productName": "24개월 안심 요금제",
-    "networkOperator": "LGU",
-    "networkProtocol": "5G",
-    "monthlyPaymentFee": 28200,
-    "data": 125,
-    "dataAfter": "5Mbps",
-    "contractDiscountPeriod": 24,
-    "contractDiscountAmount": 26800
-  },
-  "8891": {
-    "productId": 8891,
-    "partnerName": "찬스모바일",
-    "productName": "24개월 안심 요금제",
-    "networkOperator": "LGU",
-    "networkProtocol": "5G",
-    "monthlyPaymentFee": 28200,
-    "data": 125,
-    "dataAfter": "5Mbps",
-    "contractDiscountPeriod": 24,
-    "contractDiscountAmount": 26800
-  },
-  "8883": {
-    "productId": 8883,
-    "partnerName": "찬스모바일",
-    "productName": "24개월 안심 요금제",
-    "networkOperator": "LGU",
-    "networkProtocol": "5G",
-    "monthlyPaymentFee": 28200,
-    "data": 125,
-    "dataAfter": "5Mbps",
-    "contractDiscountPeriod": 24,
-    "contractDiscountAmount": 26800
-  },
-  "8860": {
-    "productId": 8860,
-    "partnerName": "찬스모바일",
-    "productName": "24개월 안심 요금제",
-    "networkOperator": "LGU",
-    "networkProtocol": "5G",
-    "monthlyPaymentFee": 25400,
-    "data": 150,
-    "dataAfter": "5Mbps",
-    "contractDiscountPeriod": 24,
-    "contractDiscountAmount": 30700
-  },
-  "8761": {
-    "productId": 8761,
+  "9092": {
+    "productId": 9092,
     "partnerName": "A모바일(에넥스텔레콤)",
     "productName": "(24개월) 180GB+10Mbps 초특가 5G 요금제",
     "networkOperator": "LGU",
@@ -227,13 +95,13 @@
     "contractDiscountPeriod": 24,
     "contractDiscountAmount": 33800
   },
-  "8760": {
-    "productId": 8760,
+  "9090": {
+    "productId": 9090,
     "partnerName": "A모바일(에넥스텔레콤)",
     "productName": "(평생) 180GB+10Mbps 초특가 5G 요금제",
     "networkOperator": "LGU",
     "networkProtocol": "5G",
-    "monthlyPaymentFee": 27999,
+    "monthlyPaymentFee": 28000,
     "data": 180,
     "dataAfter": "10Mbps",
     "contractDiscountPeriod": 0,
@@ -294,7 +162,7 @@
     "networkOperator": "LGU",
     "networkProtocol": "5G",
     "monthlyPaymentFee": 28000,
-    "data": 150,
+    "data": 147,
     "dataAfter": "5Mbps",
     "contractDiscountPeriod": 24,
     "contractDiscountAmount": 32500
@@ -442,17 +310,5 @@
     "dataAfter": "3Mbps",
     "contractDiscountPeriod": 24,
     "contractDiscountAmount": 23660
-  },
-  "5095": {
-    "productId": 5095,
-    "partnerName": "이지모바일",
-    "productName": "U+ LTE 24개월 길~게 할인받자",
-    "networkOperator": "LGU",
-    "networkProtocol": "LTE",
-    "monthlyPaymentFee": 27200,
-    "data": 100,
-    "dataAfter": "5Mbps",
-    "contractDiscountPeriod": 24,
-    "contractDiscountAmount": 19000
   }
 }
