@@ -1,6 +1,6 @@
 {
-  "9250": {
-    "productId": 9250,
+  "9267": {
+    "productId": 9267,
     "partnerName": "찬스모바일",
     "productName": "24개월 안심 요금제",
     "networkOperator": "LGU",
@@ -10,6 +10,30 @@
     "dataAfter": "5Mbps",
     "contractDiscountPeriod": 24,
     "contractDiscountAmount": 26800
+  },
+  "9259": {
+    "productId": 9259,
+    "partnerName": "찬스모바일",
+    "productName": "24개월 안심 요금제",
+    "networkOperator": "LGU",
+    "networkProtocol": "5G",
+    "monthlyPaymentFee": 26500,
+    "data": 125,
+    "dataAfter": "5Mbps",
+    "contractDiscountPeriod": 24,
+    "contractDiscountAmount": 28500
+  },
+  "9250": {
+    "productId": 9250,
+    "partnerName": "찬스모바일",
+    "productName": "24개월 안심 요금제",
+    "networkOperator": "LGU",
+    "networkProtocol": "5G",
+    "monthlyPaymentFee": 26500,
+    "data": 125,
+    "dataAfter": "5Mbps",
+    "contractDiscountPeriod": 24,
+    "contractDiscountAmount": 28500
   },
   "9243": {
     "productId": 9243,
@@ -17,11 +41,11 @@
     "productName": "24개월 안심 요금제",
     "networkOperator": "LGU",
     "networkProtocol": "5G",
-    "monthlyPaymentFee": 28200,
+    "monthlyPaymentFee": 26500,
     "data": 125,
     "dataAfter": "5Mbps",
     "contractDiscountPeriod": 24,
-    "contractDiscountAmount": 26800
+    "contractDiscountAmount": 28500
   },
   "9235": {
     "productId": 9235,
@@ -29,11 +53,11 @@
     "productName": "24개월 안심 요금제",
     "networkOperator": "LGU",
     "networkProtocol": "5G",
-    "monthlyPaymentFee": 28200,
+    "monthlyPaymentFee": 26500,
     "data": 125,
     "dataAfter": "5Mbps",
     "contractDiscountPeriod": 24,
-    "contractDiscountAmount": 26800
+    "contractDiscountAmount": 28500
   },
   "9228": {
     "productId": 9228,
@@ -41,11 +65,11 @@
     "productName": "24개월 안심 요금제",
     "networkOperator": "LGU",
     "networkProtocol": "5G",
-    "monthlyPaymentFee": 28200,
+    "monthlyPaymentFee": 26500,
     "data": 125,
     "dataAfter": "5Mbps",
     "contractDiscountPeriod": 24,
-    "contractDiscountAmount": 26800
+    "contractDiscountAmount": 28500
   },
   "9219": {
     "productId": 9219,
@@ -53,11 +77,11 @@
     "productName": "24개월 안심 요금제",
     "networkOperator": "LGU",
     "networkProtocol": "5G",
-    "monthlyPaymentFee": 28200,
+    "monthlyPaymentFee": 26500,
     "data": 125,
     "dataAfter": "5Mbps",
     "contractDiscountPeriod": 24,
-    "contractDiscountAmount": 26800
+    "contractDiscountAmount": 28500
   },
   "9206": {
     "productId": 9206,
@@ -65,11 +89,11 @@
     "productName": "24개월 안심 요금제",
     "networkOperator": "LGU",
     "networkProtocol": "5G",
-    "monthlyPaymentFee": 28200,
+    "monthlyPaymentFee": 26500,
     "data": 125,
     "dataAfter": "5Mbps",
     "contractDiscountPeriod": 24,
-    "contractDiscountAmount": 26800
+    "contractDiscountAmount": 28500
   },
   "9186": {
     "productId": 9186,
@@ -77,11 +101,11 @@
     "productName": "24개월 안심 요금제",
     "networkOperator": "LGU",
     "networkProtocol": "5G",
-    "monthlyPaymentFee": 28200,
+    "monthlyPaymentFee": 26500,
     "data": 125,
     "dataAfter": "5Mbps",
     "contractDiscountPeriod": 24,
-    "contractDiscountAmount": 26800
+    "contractDiscountAmount": 28500
   },
   "9178": {
     "productId": 9178,
@@ -89,11 +113,11 @@
     "productName": "24개월 안심 요금제",
     "networkOperator": "LGU",
     "networkProtocol": "5G",
-    "monthlyPaymentFee": 28200,
+    "monthlyPaymentFee": 26500,
     "data": 125,
     "dataAfter": "5Mbps",
     "contractDiscountPeriod": 24,
-    "contractDiscountAmount": 26800
+    "contractDiscountAmount": 28500
   },
   "9174": {
     "productId": 9174,
@@ -101,11 +125,11 @@
     "productName": "24개월 안심 요금제",
     "networkOperator": "LGU",
     "networkProtocol": "5G",
-    "monthlyPaymentFee": 28200,
+    "monthlyPaymentFee": 26500,
     "data": 125,
     "dataAfter": "5Mbps",
     "contractDiscountPeriod": 24,
-    "contractDiscountAmount": 26800
+    "contractDiscountAmount": 28500
   },
   "9162": {
     "productId": 9162,
@@ -113,11 +137,11 @@
     "productName": "24개월 안심 요금제",
     "networkOperator": "LGU",
     "networkProtocol": "5G",
-    "monthlyPaymentFee": 28200,
+    "monthlyPaymentFee": 26500,
     "data": 125,
     "dataAfter": "5Mbps",
     "contractDiscountPeriod": 24,
-    "contractDiscountAmount": 26800
+    "contractDiscountAmount": 28500
   },
   "9156": {
     "productId": 9156,
@@ -125,11 +149,11 @@
     "productName": "24개월 안심 요금제",
     "networkOperator": "LGU",
     "networkProtocol": "5G",
-    "monthlyPaymentFee": 28200,
+    "monthlyPaymentFee": 26500,
     "data": 125,
     "dataAfter": "5Mbps",
     "contractDiscountPeriod": 24,
-    "contractDiscountAmount": 26800
+    "contractDiscountAmount": 28500
   },
   "9147": {
     "productId": 9147,
@@ -137,11 +161,11 @@
     "productName": "24개월 안심 요금제",
     "networkOperator": "LGU",
     "networkProtocol": "5G",
-    "monthlyPaymentFee": 28200,
+    "monthlyPaymentFee": 26500,
     "data": 125,
     "dataAfter": "5Mbps",
     "contractDiscountPeriod": 24,
-    "contractDiscountAmount": 26800
+    "contractDiscountAmount": 28500
   },
   "9137": {
     "productId": 9137,
@@ -149,11 +173,11 @@
     "productName": "24개월 안심 요금제",
     "networkOperator": "LGU",
     "networkProtocol": "5G",
-    "monthlyPaymentFee": 28200,
+    "monthlyPaymentFee": 26500,
     "data": 125,
     "dataAfter": "5Mbps",
     "contractDiscountPeriod": 24,
-    "contractDiscountAmount": 26800
+    "contractDiscountAmount": 28500
   },
   "9119": {
     "productId": 9119,
@@ -161,11 +185,11 @@
     "productName": "24개월 안심 요금제",
     "networkOperator": "LGU",
     "networkProtocol": "5G",
-    "monthlyPaymentFee": 28200,
+    "monthlyPaymentFee": 26500,
     "data": 125,
     "dataAfter": "5Mbps",
     "contractDiscountPeriod": 24,
-    "contractDiscountAmount": 26800
+    "contractDiscountAmount": 28500
   },
   "9092": {
     "productId": 9092,
@@ -197,11 +221,11 @@
     "productName": "[L]5G 데이터180GB+",
     "networkOperator": "LGU",
     "networkProtocol": "5G",
-    "monthlyPaymentFee": 26000,
+    "monthlyPaymentFee": 27900,
     "data": 180,
     "dataAfter": "10Mbps",
     "contractDiscountPeriod": 24,
-    "contractDiscountAmount": 41000
+    "contractDiscountAmount": 39100
   },
   "8429": {
     "productId": 8429,
@@ -293,11 +317,11 @@
     "productName": "5G 음성기본 150GB+(24개월)",
     "networkOperator": "LGU",
     "networkProtocol": "5G",
-    "monthlyPaymentFee": 25400,
+    "monthlyPaymentFee": 26400,
     "data": 150,
     "dataAfter": "5Mbps",
     "contractDiscountPeriod": 24,
-    "contractDiscountAmount": 30700
+    "contractDiscountAmount": 29700
   },
   "7063": {
     "productId": 7063,
@@ -305,11 +329,11 @@
     "productName": "[24개월할인] L_5G 음성기본 125GB+5Mbps",
     "networkOperator": "LGU",
     "networkProtocol": "5G",
-    "monthlyPaymentFee": 28200,
+    "monthlyPaymentFee": 26500,
     "data": 125,
     "dataAfter": "5Mbps",
     "contractDiscountPeriod": 24,
-    "contractDiscountAmount": 26800
+    "contractDiscountAmount": 28500
   },
   "6981": {
     "productId": 6981,
@@ -389,10 +413,10 @@
     "productName": "알찬 5G 음성기본 95GB+3Mbps",
     "networkOperator": "LGU",
     "networkProtocol": "5G",
-    "monthlyPaymentFee": 25840,
+    "monthlyPaymentFee": 25400,
     "data": 95,
     "dataAfter": "3Mbps",
     "contractDiscountPeriod": 24,
-    "contractDiscountAmount": 23660
+    "contractDiscountAmount": 24100
   }
 }
