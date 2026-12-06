@@ -1,4 +1,16 @@
 {
+  "9277": {
+    "productId": 9277,
+    "partnerName": "찬스모바일",
+    "productName": "24개월 안심 요금제",
+    "networkOperator": "LGU",
+    "networkProtocol": "5G",
+    "monthlyPaymentFee": 26500,
+    "data": 125,
+    "dataAfter": "5Mbps",
+    "contractDiscountPeriod": 24,
+    "contractDiscountAmount": 28500
+  },
   "9267": {
     "productId": 9267,
     "partnerName": "찬스모바일",
