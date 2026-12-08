@@ -1,4 +1,28 @@
 {
+  "9358": {
+    "productId": 9358,
+    "partnerName": "찬스모바일",
+    "productName": "24개월 안심 요금제",
+    "networkOperator": "LGU",
+    "networkProtocol": "5G",
+    "monthlyPaymentFee": 26500,
+    "data": 125,
+    "dataAfter": "5Mbps",
+    "contractDiscountPeriod": 24,
+    "contractDiscountAmount": 28500
+  },
+  "9346": {
+    "productId": 9346,
+    "partnerName": "찬스모바일",
+    "productName": "24개월 안심 요금제",
+    "networkOperator": "LGU",
+    "networkProtocol": "5G",
+    "monthlyPaymentFee": 26500,
+    "data": 125,
+    "dataAfter": "5Mbps",
+    "contractDiscountPeriod": 24,
+    "contractDiscountAmount": 28500
+  },
   "9316": {
     "productId": 9316,
     "partnerName": "찬스모바일",
@@ -287,6 +311,18 @@
     "contractDiscountPeriod": 24,
     "contractDiscountAmount": 39100
   },
+  "8429": {
+    "productId": 8429,
+    "partnerName": "유니컴즈",
+    "productName": "[L] 5G 데이터 180GB+_2y_plus",
+    "networkOperator": "LGU",
+    "networkProtocol": "5G",
+    "monthlyPaymentFee": 30000,
+    "data": 180,
+    "dataAfter": "10Mbps",
+    "contractDiscountPeriod": 24,
+    "contractDiscountAmount": 31200
+  },
   "8172": {
     "productId": 8172,
     "partnerName": "KCT (티플러스)",
@@ -311,6 +347,30 @@
     "contractDiscountPeriod": 24,
     "contractDiscountAmount": 23800
   },
+  "7819": {
+    "productId": 7819,
+    "partnerName": "유니컴즈",
+    "productName": "[L] 5G 데이터 150GB+_2y_plus",
+    "networkOperator": "LGU",
+    "networkProtocol": "5G",
+    "monthlyPaymentFee": 29000,
+    "data": 147,
+    "dataAfter": "5Mbps",
+    "contractDiscountPeriod": 24,
+    "contractDiscountAmount": 31500
+  },
+  "7818": {
+    "productId": 7818,
+    "partnerName": "유니컴즈",
+    "productName": "[L] 5G 데이터 125GB+_2y_plus",
+    "networkOperator": "LGU",
+    "networkProtocol": "5G",
+    "monthlyPaymentFee": 28500,
+    "data": 125,
+    "dataAfter": "5Mbps",
+    "contractDiscountPeriod": 24,
+    "contractDiscountAmount": 25400
+  },
   "7815": {
     "productId": 7815,
     "partnerName": "유니컴즈",
@@ -322,6 +382,18 @@
     "dataAfter": "5Mbps",
     "contractDiscountPeriod": 24,
     "contractDiscountAmount": 25900
+  },
+  "7809": {
+    "productId": 7809,
+    "partnerName": "유니컴즈",
+    "productName": "[L] 5G 데이터 95GB+_2y_plus",
+    "networkOperator": "LGU",
+    "networkProtocol": "5G",
+    "monthlyPaymentFee": 27500,
+    "data": 95,
+    "dataAfter": "3Mbps",
+    "contractDiscountPeriod": 24,
+    "contractDiscountAmount": 27800
   },
   "7505": {
     "productId": 7505,
