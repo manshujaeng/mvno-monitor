@@ -31,8 +31,9 @@ jobs:
 
       - name: Check MVNOHub
         run: python check_mvno.py
-        
+
       - name: Check MOYO
+        if: always()
         run: python check_moyo.py  
 
       - name: Commit state file
