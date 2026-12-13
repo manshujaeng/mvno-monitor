@@ -97,7 +97,7 @@ def get_products():
         content = None
 
         # 스케줄 실행 시 타임아웃 에러가 너무 자주 발생, 3회 시도
-        for attempt in range(3):
+        for attempt in range(1):
 
             try:
                 response = requests.get(
