@@ -10,7 +10,7 @@ STATE_FILE = "known_mvno.json"
 TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN")
 TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID")
 tele_msg = ""
-
+MAX_MESSAGE_LENGTH = 4000
 
 def send_telegram(message: str):
     if not TELEGRAM_TOKEN or not TELEGRAM_CHAT_ID:
@@ -94,7 +94,11 @@ def get_products():
             "sortDirection": "DESC",
         }
 
-        for attempt in range(3):  # 스케줄 실행 시 타임아웃 에러가 너무 자주 발생, 3회 시도
+        content = None
+
+        # 스케줄 실행 시 타임아웃 에러가 너무 자주 발생, 3회 시도
+        for attempt in range(3):
+
             try:
                 response = requests.get(
                     URL,
@@ -109,22 +113,65 @@ def get_products():
                     },
                     timeout=30,
                 )
-                response.raise_for_status()
-                print(f"MVNOHub 응답 수신({attempt+1}회 시도): {response.status_code}")
-                break
-                
-            except Exception as e:
-                print(f"{attempt+1}회 실패: {e}")
-        
-                if attempt < 2:
-                    time.sleep(60)
-                else:
-                    send_telegram(f"MVNOHub 요청 실패: {type(e).__name__} \n{e}")
-                    return {}
-        
-        content = response.json()["pageResult"]["content"]
 
-        if not content: break
+                response.raise_for_status()
+
+                # JSON 변환도 재시도 구문 안에서 처리
+                data = response.json()
+
+                # 응답 구조 확인
+                content = data["pageResult"]["content"]
+
+                if not isinstance(content, list):
+                    raise ValueError("요금제 목록이 리스트 형식이 아닙니다.")
+
+                print(
+                    f"MVNOHub 응답 정상 "
+                    f"({attempt + 1}회 시도): "
+                    f"{response.status_code}, "
+                    f"요금제 {len(content)}개"
+                )
+
+                break
+
+            except Exception as e:
+
+                print(
+                    f"MVNOHub {attempt + 1}회 시도 실패: "
+                    f"{type(e).__name__}: {e}"
+                )
+
+                # 응답 내용 확인용 로그
+                if 'response' in locals():
+                    print(
+                        "응답 형식:",
+                        response.headers.get("Content-Type")
+                    )
+                    print(
+                        "응답 내용:",
+                        repr(response.text[:300])
+                    )
+
+                if attempt < 2:
+                    print("60초 후 재시도합니다.")
+                    time.sleep(60)
+
+                else:
+                    send_telegram(
+                        f"MVNOHub 요청 및 데이터 처리 최종 실패\n"
+                        f"{type(e).__name__}: {e}"
+                    )
+
+                    # 실패와 정상적인 빈 결과를 구분
+                    return None
+
+        # 정상적으로 받은 데이터가 없으면 중단
+        if content is None:
+            return None
+
+        if not content:
+            break
+
 
         for p in content:
             if str(p["contractDiscountPeriod"]) not in ("24", "0"): continue  # 24개월 평생요금(0월)만 추출
@@ -209,8 +256,10 @@ def main():
     global tele_msg
     #send_telegram("GitHub Actions 테스트\n\n알뜰폰 모니터링이 정상 동작합니다.")
     current = get_products()
-    if not current:  # 상품 조회 실패
+    if current is None:
+        print("알뜰폰허브 수집 실패 - 기존 데이터 유지")
         return
+        
     print(f"현재 요금제 수: {len(current)}")
     previous = load_state()
 
