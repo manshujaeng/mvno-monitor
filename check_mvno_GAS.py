@@ -30,8 +30,8 @@ def send_telegram(message: str):
         response = requests.get(full_url, headers=headers, timeout=15)
         
         # 3. 실제 GAS가 응답한 내용과 상태 코드 출력 (원인 파악용)
-        print("상태 코드:", response.status_code)
-        print("응답 내용:", response.text[:200])
+        #print("상태 코드:", response.status_code)
+        #print("응답 내용:", response.text[:200])
         
     except requests.RequestException as error:
         print(f"GAS 전송 실패: {error}")
