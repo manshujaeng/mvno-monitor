@@ -20,7 +20,7 @@ jobs:
           # 필요한 외부 라이브러리가 있다면 아래 줄에 추가 (예: pip install requests)
           
       - name: Build EXE
-        run: pyinstaller --onefile check_mvno.py
+        run: pyinstaller --onefile check_mvno_GAS.py
         # 콘솔(검은 창) 없이 실행하려면 --noconsole 추가
 
       - name: Upload EXE artifact
