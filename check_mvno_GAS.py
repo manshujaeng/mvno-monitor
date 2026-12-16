@@ -2,6 +2,7 @@ import json
 import os
 import requests
 import time
+import urllib.parse
 
 URL = "https://www.mvnohub.kr/rest/product/search"
 
@@ -17,13 +18,23 @@ def send_telegram(message: str):
     #GAS_URL = 'https://script.google.com/macros/s/여기에_웹앱_ID/exec'
     GAS_URL = 'https://script.google.com/macros/s/AKfycbxfbVC_3xF47YE4GDpTqQ3yUpFyXZpyUMI0cMumvj2VmE4MLz77jZ0vY_6Q63FUjWEo/exec' 
     try:
-        # params에 딕셔너리로 넘기면 requests가 자동으로 URL 인코딩(encodeURIComponent)을 처리합니다.
-        response = requests.get(GAS_URL, params={'message': text}, timeout=10)
-        response.raise_for_status()  # HTTP 에러(4xx, 5xx) 발생 시 예외 처리
-        return
+        # 1. 브라우저 get방식
+        encoded_text = urllib.parse.quote(message)
+        full_url = f"{GAS_URL}?message={encoded_text}"
+        
+        # 2. 일반 웹 브라우저에서 접속한 것처럼 User-Agent 헤더 추가
+        headers = {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        }
+        
+        response = requests.get(full_url, headers=headers, timeout=15)
+        
+        # 3. 실제 GAS가 응답한 내용과 상태 코드 출력 (원인 파악용)
+        print("상태 코드:", response.status_code)
+        print("응답 내용:", response.text[:200])
+        
     except requests.RequestException as error:
         print(f"GAS 전송 실패: {error}")
-        return
 
     """
     if not TELEGRAM_TOKEN or not TELEGRAM_CHAT_ID:
